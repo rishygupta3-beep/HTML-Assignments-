@@ -1,0 +1,200 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CSS Box Model</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #252525;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Position */
+.position {
+    width: 308px;
+    height: 271px;
+    border: 1px dotted #777;
+    position: relative;
+    color: white;
+    font-size: 14px;
+}
+
+.position-label {
+    position: absolute;
+    top: 4px;
+    left: 7px;
+}
+
+.position .top {
+    position: absolute;
+    top: 4px;
+    left: 50%;
+}
+
+.position .left {
+    position: absolute;
+    left: 4px;
+    top: 50%;
+}
+
+.position .right {
+    position: absolute;
+    right: 4px;
+    top: 50%;
+}
+
+.position .bottom {
+    position: absolute;
+    bottom: 4px;
+    left: 50%;
+}
+
+/* Margin */
+.margin {
+    position: absolute;
+    top: 29px;
+    left: 17px;
+    width: 270px;
+    height: 211px;
+    background: #b58b5e;
+    border: 1px solid #171717;
+}
+
+/* Border */
+.border {
+    position: absolute;
+    top: 29px;
+    left: 22px;
+    width: 225px;
+    height: 151px;
+    background: #e5c78c;
+    border: 1px solid #171717;
+}
+
+/* Padding */
+.padding {
+    position: absolute;
+    top: 29px;
+    left: 21px;
+    width: 180px;
+    height: 91px;
+    background: #b9c68d;
+    border: 1px dashed #333;
+}
+
+/* Content */
+.content {
+    position: absolute;
+    top: 29px;
+    left: 29px;
+    width: 120px;
+    height: 31px;
+    background: #83b5c4;
+    border: 1px solid #222;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 14px;
+}
+
+/* Common labels */
+.label {
+    position: absolute;
+    top: 6px;
+    left: 7px;
+    font-size: 14px;
+    color: #222;
+}
+
+/* Values */
+.value {
+    position: absolute;
+    color: #222;
+    font-size: 14px;
+}
+
+.top-value {
+    top: 5px;
+    left: 50%;
+}
+
+.left-value {
+    left: 7px;
+    top: 50%;
+}
+
+.right-value {
+    right: 7px;
+    top: 50%;
+}
+
+.bottom-value {
+    bottom: 5px;
+    left: 50%;
+}
+</style>
+</head>
+
+<body>
+
+<div class="position">
+
+    <span class="position-label">position</span>
+
+    <span class="top">0</span>
+    <span class="left">0</span>
+    <span class="right">0</span>
+    <span class="bottom">0</span>
+
+    <div class="margin">
+
+        <span class="label">margin</span>
+
+        <span class="value top-value">0</span>
+        <span class="value left-value">0</span>
+        <span class="value right-value">0</span>
+        <span class="value bottom-value">0</span>
+
+        <div class="border">
+
+            <span class="label">border</span>
+
+            <span class="value top-value">0</span>
+            <span class="value left-value">0</span>
+            <span class="value right-value">0</span>
+            <span class="value bottom-value">0</span>
+
+            <div class="padding">
+
+                <span class="label">padding</span>
+
+                <span class="value top-value">56</span>
+                <span class="value left-value">0</span>
+                <span class="value right-value">0</span>
+                <span class="value bottom-value">0</span>
+
+                <div class="content">
+                    710×542
+                </div>
+
+            </div>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
+```
